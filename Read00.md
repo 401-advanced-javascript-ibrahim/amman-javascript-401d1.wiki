@@ -57,3 +57,4 @@ This article talks about the most important steps for any programmer to solve an
 |Lack of resources|Additional resources|
 
 
+## [See it on Wiki](https://github.com/401-advanced-javascript-ibrahim/amman-javascript-401d1/wiki/Read00)
