@@ -26,5 +26,23 @@
   - pg
 
 ## TTD 
-- is the methodology for writing code
+- is the methodology for writing code, and it is broken into three:
+  - RED: making a plan
+  - GREEN: write a code that pass 
+  - REFACTOR: re type your code in a way to become faster
 
+## Running Tests
+- install packages `jest` & `eslint`
+- edit your package.json to include test command 
+- `npm test` will run your test suite 
+
+## Continuous Integration
+- this is the process of merging continuously
+
+## Continuous Delivery
+- Deploying software in short cycles by ensuring that software can be deployed 
+
+## Github Actions
+- It is a host to your test. Actions are included into your repo root folder like this `.github/workspaces/.yml`, they will automatically will do your test after every push and/or pull request.
+
+## [See it on wiki](https://github.com/401-advanced-javascript-ibrahim/amman-javascript-401d1/wiki/Read01/) 
