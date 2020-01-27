@@ -17,9 +17,16 @@ UPDATE => PUT
 DESTROY => DELETE
 
 ## Server Testing
-- 
-## Test Pyramid
+- Avoid the actual code for testing, but you can export your server as a module in a library, then you can use `supertests`
 
+## Test Pyramid
+- Server Testing crosses boundaries
+  - Units: Server Internal Functions
+    - Mock any integrations (like data fetching)
+  - Integration: How it connects to other services
+    - Really connect to other services (hard dependencies) 
+  - Acceptance
+    - The server might be a dependency of some other test
 
 
 
