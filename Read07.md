@@ -12,8 +12,11 @@
 
 ## CRUD Operations with REST and Express
 CREATE => POST
+
 READ => GET
+
 UPDATE => PUT
+
 DESTROY => DELETE
 
 ## Server Testing
