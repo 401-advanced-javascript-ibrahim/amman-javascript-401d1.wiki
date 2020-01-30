@@ -53,6 +53,6 @@
 ### Peek O(1):
 - When conducting a peek, you will only be viewing the first node of the queue.
 
-## [See it on wiki](https://github.com/401-advanced-javascript-ibrahim/amman-javascript-401d1/wiki)
+## [See it on wiki](https://github.com/401-advanced-javascript-ibrahim/amman-javascript-401d1/wiki/Stacks-and-Queues)
 
 
