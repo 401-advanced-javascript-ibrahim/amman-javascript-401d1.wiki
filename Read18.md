@@ -14,4 +14,4 @@
 - With TCP, you connect directly to a server with a keep-alive type of connection.
 
 ## Messaging
-- Standard node events are sent with emit() and received with on() … Socket.io uses the same methodology/terminology.
+- Standard node events are sent with `emit()` and received with `on()` … Socket.io uses the same methodology/terminology.
